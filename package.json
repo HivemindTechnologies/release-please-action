@@ -28,7 +28,7 @@
   },
   "homepage": "https://github.com/googleapis/release-please-action#readme",
   "dependencies": {
-      "@actions/core": "^1.10.0",
+      "@actions/core": "^1.11.1",
       "release-please": "git+ssh://git@github.com:HivemindTechnologies/release-please"
   },
   "devDependencies": {
